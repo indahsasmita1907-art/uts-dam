@@ -1,0 +1,694 @@
+Package,City,Place_Tourism1,Place_Tourism2,Place_Tourism3,Place_Tourism4,Place_Tourism5,Date,Temperature_Mean_C,Temperature_Max_C,Temperature_Min_C,Precipitation_MM,Latitude,Longitude
+1,Jakarta,Pasar Tanah Abang,Taman Ayodya,Museum Tekstil,,,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+1,Jakarta,Pasar Tanah Abang,Taman Ayodya,Museum Tekstil,,,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+1,Jakarta,Pasar Tanah Abang,Taman Ayodya,Museum Tekstil,,,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+1,Jakarta,Pasar Tanah Abang,Taman Ayodya,Museum Tekstil,,,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+1,Jakarta,Pasar Tanah Abang,Taman Ayodya,Museum Tekstil,,,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+1,Jakarta,Pasar Tanah Abang,Taman Ayodya,Museum Tekstil,,,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+1,Jakarta,Pasar Tanah Abang,Taman Ayodya,Museum Tekstil,,,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+2,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Petak Sembilan,,,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+2,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Petak Sembilan,,,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+2,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Petak Sembilan,,,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+2,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Petak Sembilan,,,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+2,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Petak Sembilan,,,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+2,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Petak Sembilan,,,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+2,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Petak Sembilan,,,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+3,Jakarta,Perpustakaan Nasional,Monas,Masjid Istiqlal,,,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+3,Jakarta,Perpustakaan Nasional,Monas,Masjid Istiqlal,,,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+3,Jakarta,Perpustakaan Nasional,Monas,Masjid Istiqlal,,,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+3,Jakarta,Perpustakaan Nasional,Monas,Masjid Istiqlal,,,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+3,Jakarta,Perpustakaan Nasional,Monas,Masjid Istiqlal,,,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+3,Jakarta,Perpustakaan Nasional,Monas,Masjid Istiqlal,,,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+3,Jakarta,Perpustakaan Nasional,Monas,Masjid Istiqlal,,,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+4,Jakarta,Pulau Tidung,Pulau Bidadari,Pulau Pari,Pulau Pramuka,Pulau Pelangi,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+4,Jakarta,Pulau Tidung,Pulau Bidadari,Pulau Pari,Pulau Pramuka,Pulau Pelangi,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+4,Jakarta,Pulau Tidung,Pulau Bidadari,Pulau Pari,Pulau Pramuka,Pulau Pelangi,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+4,Jakarta,Pulau Tidung,Pulau Bidadari,Pulau Pari,Pulau Pramuka,Pulau Pelangi,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+4,Jakarta,Pulau Tidung,Pulau Bidadari,Pulau Pari,Pulau Pramuka,Pulau Pelangi,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+4,Jakarta,Pulau Tidung,Pulau Bidadari,Pulau Pari,Pulau Pramuka,Pulau Pelangi,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+4,Jakarta,Pulau Tidung,Pulau Bidadari,Pulau Pari,Pulau Pramuka,Pulau Pelangi,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+5,Jakarta,Museum Satria Mandala,Museum Wayang,Museum Bahari Jakarta,Museum Macan (Modern and Contemporary Art in Nusantara),,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+5,Jakarta,Museum Satria Mandala,Museum Wayang,Museum Bahari Jakarta,Museum Macan (Modern and Contemporary Art in Nusantara),,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+5,Jakarta,Museum Satria Mandala,Museum Wayang,Museum Bahari Jakarta,Museum Macan (Modern and Contemporary Art in Nusantara),,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+5,Jakarta,Museum Satria Mandala,Museum Wayang,Museum Bahari Jakarta,Museum Macan (Modern and Contemporary Art in Nusantara),,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+5,Jakarta,Museum Satria Mandala,Museum Wayang,Museum Bahari Jakarta,Museum Macan (Modern and Contemporary Art in Nusantara),,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+5,Jakarta,Museum Satria Mandala,Museum Wayang,Museum Bahari Jakarta,Museum Macan (Modern and Contemporary Art in Nusantara),,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+5,Jakarta,Museum Satria Mandala,Museum Wayang,Museum Bahari Jakarta,Museum Macan (Modern and Contemporary Art in Nusantara),,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+6,Jakarta,Waterboom PIK (Pantai Indah Kapuk),Jakarta Aquarium dan Safari,SnowBay Waterpark,,,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+6,Jakarta,Waterboom PIK (Pantai Indah Kapuk),Jakarta Aquarium dan Safari,SnowBay Waterpark,,,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+6,Jakarta,Waterboom PIK (Pantai Indah Kapuk),Jakarta Aquarium dan Safari,SnowBay Waterpark,,,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+6,Jakarta,Waterboom PIK (Pantai Indah Kapuk),Jakarta Aquarium dan Safari,SnowBay Waterpark,,,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+6,Jakarta,Waterboom PIK (Pantai Indah Kapuk),Jakarta Aquarium dan Safari,SnowBay Waterpark,,,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+6,Jakarta,Waterboom PIK (Pantai Indah Kapuk),Jakarta Aquarium dan Safari,SnowBay Waterpark,,,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+6,Jakarta,Waterboom PIK (Pantai Indah Kapuk),Jakarta Aquarium dan Safari,SnowBay Waterpark,,,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+7,Jakarta,Alive Museum Ancol,Ocean Ecopark,SnowBay Waterpark,,,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+7,Jakarta,Alive Museum Ancol,Ocean Ecopark,SnowBay Waterpark,,,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+7,Jakarta,Alive Museum Ancol,Ocean Ecopark,SnowBay Waterpark,,,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+7,Jakarta,Alive Museum Ancol,Ocean Ecopark,SnowBay Waterpark,,,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+7,Jakarta,Alive Museum Ancol,Ocean Ecopark,SnowBay Waterpark,,,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+7,Jakarta,Alive Museum Ancol,Ocean Ecopark,SnowBay Waterpark,,,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+7,Jakarta,Alive Museum Ancol,Ocean Ecopark,SnowBay Waterpark,,,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+8,Jakarta,Kota Tua,Museum Bank Indonesia,Monas,Perpustakaan Nasional,Masjid Istiqlal,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+8,Jakarta,Kota Tua,Museum Bank Indonesia,Monas,Perpustakaan Nasional,Masjid Istiqlal,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+8,Jakarta,Kota Tua,Museum Bank Indonesia,Monas,Perpustakaan Nasional,Masjid Istiqlal,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+8,Jakarta,Kota Tua,Museum Bank Indonesia,Monas,Perpustakaan Nasional,Masjid Istiqlal,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+8,Jakarta,Kota Tua,Museum Bank Indonesia,Monas,Perpustakaan Nasional,Masjid Istiqlal,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+8,Jakarta,Kota Tua,Museum Bank Indonesia,Monas,Perpustakaan Nasional,Masjid Istiqlal,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+8,Jakarta,Kota Tua,Museum Bank Indonesia,Monas,Perpustakaan Nasional,Masjid Istiqlal,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+9,Jakarta,Galeri Nasional Indonesia,Museum Seni Rupa dan Kramik,Galeri Indonesia Kaya,,,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+9,Jakarta,Galeri Nasional Indonesia,Museum Seni Rupa dan Kramik,Galeri Indonesia Kaya,,,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+9,Jakarta,Galeri Nasional Indonesia,Museum Seni Rupa dan Kramik,Galeri Indonesia Kaya,,,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+9,Jakarta,Galeri Nasional Indonesia,Museum Seni Rupa dan Kramik,Galeri Indonesia Kaya,,,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+9,Jakarta,Galeri Nasional Indonesia,Museum Seni Rupa dan Kramik,Galeri Indonesia Kaya,,,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+9,Jakarta,Galeri Nasional Indonesia,Museum Seni Rupa dan Kramik,Galeri Indonesia Kaya,,,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+9,Jakarta,Galeri Nasional Indonesia,Museum Seni Rupa dan Kramik,Galeri Indonesia Kaya,,,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+10,Jakarta,Taman Impian Jaya Ancol,Kota Tua,Museum Bank Indonesia,Museum Fatahillah,Museum Wayang,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+10,Jakarta,Taman Impian Jaya Ancol,Kota Tua,Museum Bank Indonesia,Museum Fatahillah,Museum Wayang,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+10,Jakarta,Taman Impian Jaya Ancol,Kota Tua,Museum Bank Indonesia,Museum Fatahillah,Museum Wayang,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+10,Jakarta,Taman Impian Jaya Ancol,Kota Tua,Museum Bank Indonesia,Museum Fatahillah,Museum Wayang,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+10,Jakarta,Taman Impian Jaya Ancol,Kota Tua,Museum Bank Indonesia,Museum Fatahillah,Museum Wayang,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+10,Jakarta,Taman Impian Jaya Ancol,Kota Tua,Museum Bank Indonesia,Museum Fatahillah,Museum Wayang,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+10,Jakarta,Taman Impian Jaya Ancol,Kota Tua,Museum Bank Indonesia,Museum Fatahillah,Museum Wayang,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+11,Jakarta,Kota Tua,Jembatan Kota Intan,Klenteng Jin De Yuan,Wisata Kuliner Pecenongan,,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+11,Jakarta,Kota Tua,Jembatan Kota Intan,Klenteng Jin De Yuan,Wisata Kuliner Pecenongan,,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+11,Jakarta,Kota Tua,Jembatan Kota Intan,Klenteng Jin De Yuan,Wisata Kuliner Pecenongan,,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+11,Jakarta,Kota Tua,Jembatan Kota Intan,Klenteng Jin De Yuan,Wisata Kuliner Pecenongan,,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+11,Jakarta,Kota Tua,Jembatan Kota Intan,Klenteng Jin De Yuan,Wisata Kuliner Pecenongan,,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+11,Jakarta,Kota Tua,Jembatan Kota Intan,Klenteng Jin De Yuan,Wisata Kuliner Pecenongan,,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+11,Jakarta,Kota Tua,Jembatan Kota Intan,Klenteng Jin De Yuan,Wisata Kuliner Pecenongan,,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+12,Jakarta,Hutan Kota Srengseng,Taman Cattleya,Freedom Library,,,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+12,Jakarta,Hutan Kota Srengseng,Taman Cattleya,Freedom Library,,,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+12,Jakarta,Hutan Kota Srengseng,Taman Cattleya,Freedom Library,,,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+12,Jakarta,Hutan Kota Srengseng,Taman Cattleya,Freedom Library,,,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+12,Jakarta,Hutan Kota Srengseng,Taman Cattleya,Freedom Library,,,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+12,Jakarta,Hutan Kota Srengseng,Taman Cattleya,Freedom Library,,,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+12,Jakarta,Hutan Kota Srengseng,Taman Cattleya,Freedom Library,,,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+13,Jakarta,Taman Mini Indonesia Indah (TMII),Museum Satria Mandala,Pasar Tanah Abang,,,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+13,Jakarta,Taman Mini Indonesia Indah (TMII),Museum Satria Mandala,Pasar Tanah Abang,,,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+13,Jakarta,Taman Mini Indonesia Indah (TMII),Museum Satria Mandala,Pasar Tanah Abang,,,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+13,Jakarta,Taman Mini Indonesia Indah (TMII),Museum Satria Mandala,Pasar Tanah Abang,,,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+13,Jakarta,Taman Mini Indonesia Indah (TMII),Museum Satria Mandala,Pasar Tanah Abang,,,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+13,Jakarta,Taman Mini Indonesia Indah (TMII),Museum Satria Mandala,Pasar Tanah Abang,,,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+13,Jakarta,Taman Mini Indonesia Indah (TMII),Museum Satria Mandala,Pasar Tanah Abang,,,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+14,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Seni,Pasar Petak Sembilan,,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+14,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Seni,Pasar Petak Sembilan,,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+14,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Seni,Pasar Petak Sembilan,,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+14,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Seni,Pasar Petak Sembilan,,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+14,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Seni,Pasar Petak Sembilan,,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+14,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Seni,Pasar Petak Sembilan,,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+14,Jakarta,Pasar Tanah Abang,Pasar Taman Puring,Pasar Seni,Pasar Petak Sembilan,,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+15,Jakarta,Mall Thamrin City,Grand Indonesia Mall,Plaza Indonesia,,,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+15,Jakarta,Mall Thamrin City,Grand Indonesia Mall,Plaza Indonesia,,,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+15,Jakarta,Mall Thamrin City,Grand Indonesia Mall,Plaza Indonesia,,,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+15,Jakarta,Mall Thamrin City,Grand Indonesia Mall,Plaza Indonesia,,,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+15,Jakarta,Mall Thamrin City,Grand Indonesia Mall,Plaza Indonesia,,,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+15,Jakarta,Mall Thamrin City,Grand Indonesia Mall,Plaza Indonesia,,,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+15,Jakarta,Mall Thamrin City,Grand Indonesia Mall,Plaza Indonesia,,,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+16,Jakarta,Museum Joang 45,Museum Fatahillah,Museum Bank Indonesia,Museum Taman Prasasti,Museum Nasional,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+16,Jakarta,Museum Joang 45,Museum Fatahillah,Museum Bank Indonesia,Museum Taman Prasasti,Museum Nasional,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+16,Jakarta,Museum Joang 45,Museum Fatahillah,Museum Bank Indonesia,Museum Taman Prasasti,Museum Nasional,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+16,Jakarta,Museum Joang 45,Museum Fatahillah,Museum Bank Indonesia,Museum Taman Prasasti,Museum Nasional,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+16,Jakarta,Museum Joang 45,Museum Fatahillah,Museum Bank Indonesia,Museum Taman Prasasti,Museum Nasional,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+16,Jakarta,Museum Joang 45,Museum Fatahillah,Museum Bank Indonesia,Museum Taman Prasasti,Museum Nasional,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+16,Jakarta,Museum Joang 45,Museum Fatahillah,Museum Bank Indonesia,Museum Taman Prasasti,Museum Nasional,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+17,Jakarta,Museum Sumpah Pemuda,Tugu Proklamasi,Museum Basoeki Abdullah,Museum Layang-layang,Museum Perangko,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+17,Jakarta,Museum Sumpah Pemuda,Tugu Proklamasi,Museum Basoeki Abdullah,Museum Layang-layang,Museum Perangko,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+17,Jakarta,Museum Sumpah Pemuda,Tugu Proklamasi,Museum Basoeki Abdullah,Museum Layang-layang,Museum Perangko,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+17,Jakarta,Museum Sumpah Pemuda,Tugu Proklamasi,Museum Basoeki Abdullah,Museum Layang-layang,Museum Perangko,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+17,Jakarta,Museum Sumpah Pemuda,Tugu Proklamasi,Museum Basoeki Abdullah,Museum Layang-layang,Museum Perangko,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+17,Jakarta,Museum Sumpah Pemuda,Tugu Proklamasi,Museum Basoeki Abdullah,Museum Layang-layang,Museum Perangko,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+17,Jakarta,Museum Sumpah Pemuda,Tugu Proklamasi,Museum Basoeki Abdullah,Museum Layang-layang,Museum Perangko,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+18,Jakarta,Klenteng Jin De Yuan,Masjid Istiqlal,Gereja Katedral,,,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+18,Jakarta,Klenteng Jin De Yuan,Masjid Istiqlal,Gereja Katedral,,,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+18,Jakarta,Klenteng Jin De Yuan,Masjid Istiqlal,Gereja Katedral,,,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+18,Jakarta,Klenteng Jin De Yuan,Masjid Istiqlal,Gereja Katedral,,,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+18,Jakarta,Klenteng Jin De Yuan,Masjid Istiqlal,Gereja Katedral,,,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+18,Jakarta,Klenteng Jin De Yuan,Masjid Istiqlal,Gereja Katedral,,,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+18,Jakarta,Klenteng Jin De Yuan,Masjid Istiqlal,Gereja Katedral,,,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+19,Jakarta,Taman Menteng,Taman Suropati,Taman Lapangan Banteng,Taman Cattleya,Taman Spathodea,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+19,Jakarta,Taman Menteng,Taman Suropati,Taman Lapangan Banteng,Taman Cattleya,Taman Spathodea,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+19,Jakarta,Taman Menteng,Taman Suropati,Taman Lapangan Banteng,Taman Cattleya,Taman Spathodea,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+19,Jakarta,Taman Menteng,Taman Suropati,Taman Lapangan Banteng,Taman Cattleya,Taman Spathodea,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+19,Jakarta,Taman Menteng,Taman Suropati,Taman Lapangan Banteng,Taman Cattleya,Taman Spathodea,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+19,Jakarta,Taman Menteng,Taman Suropati,Taman Lapangan Banteng,Taman Cattleya,Taman Spathodea,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+19,Jakarta,Taman Menteng,Taman Suropati,Taman Lapangan Banteng,Taman Cattleya,Taman Spathodea,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+20,Jakarta,Wisata Agro Edukatif Istana Susu Cibugary,Bumi Perkemahan Cibubur,Taman Situ Lembang,Taman Agrowisata Cilangkap,Taman Lapangan Banteng,2025-01-01,26.3,29.7,24.4,15.4,-6.2088,106.8456
+20,Jakarta,Wisata Agro Edukatif Istana Susu Cibugary,Bumi Perkemahan Cibubur,Taman Situ Lembang,Taman Agrowisata Cilangkap,Taman Lapangan Banteng,2025-01-02,27.7,30.9,24.1,0.6,-6.2088,106.8456
+20,Jakarta,Wisata Agro Edukatif Istana Susu Cibugary,Bumi Perkemahan Cibubur,Taman Situ Lembang,Taman Agrowisata Cilangkap,Taman Lapangan Banteng,2025-01-03,28.0,32.0,24.5,2.2,-6.2088,106.8456
+20,Jakarta,Wisata Agro Edukatif Istana Susu Cibugary,Bumi Perkemahan Cibubur,Taman Situ Lembang,Taman Agrowisata Cilangkap,Taman Lapangan Banteng,2025-01-04,28.3,33.0,24.7,1.1,-6.2088,106.8456
+20,Jakarta,Wisata Agro Edukatif Istana Susu Cibugary,Bumi Perkemahan Cibubur,Taman Situ Lembang,Taman Agrowisata Cilangkap,Taman Lapangan Banteng,2025-01-05,27.7,31.5,25.1,18.5,-6.2088,106.8456
+20,Jakarta,Wisata Agro Edukatif Istana Susu Cibugary,Bumi Perkemahan Cibubur,Taman Situ Lembang,Taman Agrowisata Cilangkap,Taman Lapangan Banteng,2025-01-06,27.5,32.3,24.2,8.4,-6.2088,106.8456
+20,Jakarta,Wisata Agro Edukatif Istana Susu Cibugary,Bumi Perkemahan Cibubur,Taman Situ Lembang,Taman Agrowisata Cilangkap,Taman Lapangan Banteng,2025-01-07,26.7,31.1,24.2,30.5,-6.2088,106.8456
+21,Yogyakarta,Nol Kilometer Jl.Malioboro,Alun Alun Selatan Yogyakarta,Tugu Pal Putih Jogja,Bukit Lintang Sewu,Bendung Lepen,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+21,Yogyakarta,Nol Kilometer Jl.Malioboro,Alun Alun Selatan Yogyakarta,Tugu Pal Putih Jogja,Bukit Lintang Sewu,Bendung Lepen,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+21,Yogyakarta,Nol Kilometer Jl.Malioboro,Alun Alun Selatan Yogyakarta,Tugu Pal Putih Jogja,Bukit Lintang Sewu,Bendung Lepen,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+21,Yogyakarta,Nol Kilometer Jl.Malioboro,Alun Alun Selatan Yogyakarta,Tugu Pal Putih Jogja,Bukit Lintang Sewu,Bendung Lepen,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+21,Yogyakarta,Nol Kilometer Jl.Malioboro,Alun Alun Selatan Yogyakarta,Tugu Pal Putih Jogja,Bukit Lintang Sewu,Bendung Lepen,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+21,Yogyakarta,Nol Kilometer Jl.Malioboro,Alun Alun Selatan Yogyakarta,Tugu Pal Putih Jogja,Bukit Lintang Sewu,Bendung Lepen,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+21,Yogyakarta,Nol Kilometer Jl.Malioboro,Alun Alun Selatan Yogyakarta,Tugu Pal Putih Jogja,Bukit Lintang Sewu,Bendung Lepen,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+22,Yogyakarta,Air Terjun Kedung Pedut,Puncak Gunung Api Purba - Nglanggeran,Watu Mabur Mangunan,Geoforest Watu Payung Turunan,,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+22,Yogyakarta,Air Terjun Kedung Pedut,Puncak Gunung Api Purba - Nglanggeran,Watu Mabur Mangunan,Geoforest Watu Payung Turunan,,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+22,Yogyakarta,Air Terjun Kedung Pedut,Puncak Gunung Api Purba - Nglanggeran,Watu Mabur Mangunan,Geoforest Watu Payung Turunan,,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+22,Yogyakarta,Air Terjun Kedung Pedut,Puncak Gunung Api Purba - Nglanggeran,Watu Mabur Mangunan,Geoforest Watu Payung Turunan,,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+22,Yogyakarta,Air Terjun Kedung Pedut,Puncak Gunung Api Purba - Nglanggeran,Watu Mabur Mangunan,Geoforest Watu Payung Turunan,,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+22,Yogyakarta,Air Terjun Kedung Pedut,Puncak Gunung Api Purba - Nglanggeran,Watu Mabur Mangunan,Geoforest Watu Payung Turunan,,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+22,Yogyakarta,Air Terjun Kedung Pedut,Puncak Gunung Api Purba - Nglanggeran,Watu Mabur Mangunan,Geoforest Watu Payung Turunan,,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+23,Yogyakarta,Alun-alun Utara Keraton Yogyakarta,Candi Ijo,Monumen Sanapati,,,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+23,Yogyakarta,Alun-alun Utara Keraton Yogyakarta,Candi Ijo,Monumen Sanapati,,,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+23,Yogyakarta,Alun-alun Utara Keraton Yogyakarta,Candi Ijo,Monumen Sanapati,,,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+23,Yogyakarta,Alun-alun Utara Keraton Yogyakarta,Candi Ijo,Monumen Sanapati,,,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+23,Yogyakarta,Alun-alun Utara Keraton Yogyakarta,Candi Ijo,Monumen Sanapati,,,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+23,Yogyakarta,Alun-alun Utara Keraton Yogyakarta,Candi Ijo,Monumen Sanapati,,,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+23,Yogyakarta,Alun-alun Utara Keraton Yogyakarta,Candi Ijo,Monumen Sanapati,,,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+24,Yogyakarta,Pantai Indrayanti,Pantai Nglambor,Pantai Parangtritis,Pantai Sundak,Pantai Krakal,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+24,Yogyakarta,Pantai Indrayanti,Pantai Nglambor,Pantai Parangtritis,Pantai Sundak,Pantai Krakal,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+24,Yogyakarta,Pantai Indrayanti,Pantai Nglambor,Pantai Parangtritis,Pantai Sundak,Pantai Krakal,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+24,Yogyakarta,Pantai Indrayanti,Pantai Nglambor,Pantai Parangtritis,Pantai Sundak,Pantai Krakal,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+24,Yogyakarta,Pantai Indrayanti,Pantai Nglambor,Pantai Parangtritis,Pantai Sundak,Pantai Krakal,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+24,Yogyakarta,Pantai Indrayanti,Pantai Nglambor,Pantai Parangtritis,Pantai Sundak,Pantai Krakal,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+24,Yogyakarta,Pantai Indrayanti,Pantai Nglambor,Pantai Parangtritis,Pantai Sundak,Pantai Krakal,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+25,Yogyakarta,Candi Ijo,Pasar Beringharjo,Sindu Kusuma Edupark (SKE),,,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+25,Yogyakarta,Candi Ijo,Pasar Beringharjo,Sindu Kusuma Edupark (SKE),,,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+25,Yogyakarta,Candi Ijo,Pasar Beringharjo,Sindu Kusuma Edupark (SKE),,,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+25,Yogyakarta,Candi Ijo,Pasar Beringharjo,Sindu Kusuma Edupark (SKE),,,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+25,Yogyakarta,Candi Ijo,Pasar Beringharjo,Sindu Kusuma Edupark (SKE),,,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+25,Yogyakarta,Candi Ijo,Pasar Beringharjo,Sindu Kusuma Edupark (SKE),,,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+25,Yogyakarta,Candi Ijo,Pasar Beringharjo,Sindu Kusuma Edupark (SKE),,,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+26,Yogyakarta,Hutan Pinus Pengger,Bentara Budaya Yogyakarta (BBY),Desa Wisata Pulesari,,,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+26,Yogyakarta,Hutan Pinus Pengger,Bentara Budaya Yogyakarta (BBY),Desa Wisata Pulesari,,,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+26,Yogyakarta,Hutan Pinus Pengger,Bentara Budaya Yogyakarta (BBY),Desa Wisata Pulesari,,,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+26,Yogyakarta,Hutan Pinus Pengger,Bentara Budaya Yogyakarta (BBY),Desa Wisata Pulesari,,,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+26,Yogyakarta,Hutan Pinus Pengger,Bentara Budaya Yogyakarta (BBY),Desa Wisata Pulesari,,,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+26,Yogyakarta,Hutan Pinus Pengger,Bentara Budaya Yogyakarta (BBY),Desa Wisata Pulesari,,,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+26,Yogyakarta,Hutan Pinus Pengger,Bentara Budaya Yogyakarta (BBY),Desa Wisata Pulesari,,,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+27,Yogyakarta,Candi Prambanan,Candi Borobudur,Kawasan Malioboro,,,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+27,Yogyakarta,Candi Prambanan,Candi Borobudur,Kawasan Malioboro,,,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+27,Yogyakarta,Candi Prambanan,Candi Borobudur,Kawasan Malioboro,,,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+27,Yogyakarta,Candi Prambanan,Candi Borobudur,Kawasan Malioboro,,,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+27,Yogyakarta,Candi Prambanan,Candi Borobudur,Kawasan Malioboro,,,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+27,Yogyakarta,Candi Prambanan,Candi Borobudur,Kawasan Malioboro,,,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+27,Yogyakarta,Candi Prambanan,Candi Borobudur,Kawasan Malioboro,,,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+28,Yogyakarta,Pantai Patihan,Pantai Kukup,Hutan Mangrove Kulon Progo,Pantai Nguluran,Pantai Samas,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+28,Yogyakarta,Pantai Patihan,Pantai Kukup,Hutan Mangrove Kulon Progo,Pantai Nguluran,Pantai Samas,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+28,Yogyakarta,Pantai Patihan,Pantai Kukup,Hutan Mangrove Kulon Progo,Pantai Nguluran,Pantai Samas,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+28,Yogyakarta,Pantai Patihan,Pantai Kukup,Hutan Mangrove Kulon Progo,Pantai Nguluran,Pantai Samas,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+28,Yogyakarta,Pantai Patihan,Pantai Kukup,Hutan Mangrove Kulon Progo,Pantai Nguluran,Pantai Samas,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+28,Yogyakarta,Pantai Patihan,Pantai Kukup,Hutan Mangrove Kulon Progo,Pantai Nguluran,Pantai Samas,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+28,Yogyakarta,Pantai Patihan,Pantai Kukup,Hutan Mangrove Kulon Progo,Pantai Nguluran,Pantai Samas,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+29,Yogyakarta,Gembira Loka Zoo,Kampung Wisata Kadipaten,Tebing Breksi,Embung Tambakboyo,,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+29,Yogyakarta,Gembira Loka Zoo,Kampung Wisata Kadipaten,Tebing Breksi,Embung Tambakboyo,,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+29,Yogyakarta,Gembira Loka Zoo,Kampung Wisata Kadipaten,Tebing Breksi,Embung Tambakboyo,,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+29,Yogyakarta,Gembira Loka Zoo,Kampung Wisata Kadipaten,Tebing Breksi,Embung Tambakboyo,,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+29,Yogyakarta,Gembira Loka Zoo,Kampung Wisata Kadipaten,Tebing Breksi,Embung Tambakboyo,,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+29,Yogyakarta,Gembira Loka Zoo,Kampung Wisata Kadipaten,Tebing Breksi,Embung Tambakboyo,,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+29,Yogyakarta,Gembira Loka Zoo,Kampung Wisata Kadipaten,Tebing Breksi,Embung Tambakboyo,,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+30,Yogyakarta,The Lost World Castle,Monumen Sanapati,Green Village Gedangsari,Pantai Depok Jogja,,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+30,Yogyakarta,The Lost World Castle,Monumen Sanapati,Green Village Gedangsari,Pantai Depok Jogja,,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+30,Yogyakarta,The Lost World Castle,Monumen Sanapati,Green Village Gedangsari,Pantai Depok Jogja,,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+30,Yogyakarta,The Lost World Castle,Monumen Sanapati,Green Village Gedangsari,Pantai Depok Jogja,,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+30,Yogyakarta,The Lost World Castle,Monumen Sanapati,Green Village Gedangsari,Pantai Depok Jogja,,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+30,Yogyakarta,The Lost World Castle,Monumen Sanapati,Green Village Gedangsari,Pantai Depok Jogja,,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+30,Yogyakarta,The Lost World Castle,Monumen Sanapati,Green Village Gedangsari,Pantai Depok Jogja,,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+31,Yogyakarta,Puncak Segoro,Taman Pelangi Jogja,Galaxy Waterpark Jogja,,,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+31,Yogyakarta,Puncak Segoro,Taman Pelangi Jogja,Galaxy Waterpark Jogja,,,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+31,Yogyakarta,Puncak Segoro,Taman Pelangi Jogja,Galaxy Waterpark Jogja,,,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+31,Yogyakarta,Puncak Segoro,Taman Pelangi Jogja,Galaxy Waterpark Jogja,,,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+31,Yogyakarta,Puncak Segoro,Taman Pelangi Jogja,Galaxy Waterpark Jogja,,,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+31,Yogyakarta,Puncak Segoro,Taman Pelangi Jogja,Galaxy Waterpark Jogja,,,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+31,Yogyakarta,Puncak Segoro,Taman Pelangi Jogja,Galaxy Waterpark Jogja,,,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+32,Yogyakarta,Bukit Wisata Pulepayung,Hutan Pinus Asri,Kebun Teh Nglinggo,Goa Pindul,Wisata Kalibiru,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+32,Yogyakarta,Bukit Wisata Pulepayung,Hutan Pinus Asri,Kebun Teh Nglinggo,Goa Pindul,Wisata Kalibiru,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+32,Yogyakarta,Bukit Wisata Pulepayung,Hutan Pinus Asri,Kebun Teh Nglinggo,Goa Pindul,Wisata Kalibiru,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+32,Yogyakarta,Bukit Wisata Pulepayung,Hutan Pinus Asri,Kebun Teh Nglinggo,Goa Pindul,Wisata Kalibiru,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+32,Yogyakarta,Bukit Wisata Pulepayung,Hutan Pinus Asri,Kebun Teh Nglinggo,Goa Pindul,Wisata Kalibiru,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+32,Yogyakarta,Bukit Wisata Pulepayung,Hutan Pinus Asri,Kebun Teh Nglinggo,Goa Pindul,Wisata Kalibiru,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+32,Yogyakarta,Bukit Wisata Pulepayung,Hutan Pinus Asri,Kebun Teh Nglinggo,Goa Pindul,Wisata Kalibiru,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+33,Yogyakarta,Pantai Glagah,Pantai Drini,Pantai Wediombo,Pantai Jogan,Pantai Ngrenehan,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+33,Yogyakarta,Pantai Glagah,Pantai Drini,Pantai Wediombo,Pantai Jogan,Pantai Ngrenehan,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+33,Yogyakarta,Pantai Glagah,Pantai Drini,Pantai Wediombo,Pantai Jogan,Pantai Ngrenehan,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+33,Yogyakarta,Pantai Glagah,Pantai Drini,Pantai Wediombo,Pantai Jogan,Pantai Ngrenehan,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+33,Yogyakarta,Pantai Glagah,Pantai Drini,Pantai Wediombo,Pantai Jogan,Pantai Ngrenehan,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+33,Yogyakarta,Pantai Glagah,Pantai Drini,Pantai Wediombo,Pantai Jogan,Pantai Ngrenehan,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+33,Yogyakarta,Pantai Glagah,Pantai Drini,Pantai Wediombo,Pantai Jogan,Pantai Ngrenehan,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+34,Yogyakarta,Desa Wisata Sungai Code Jogja Kota,Kawasan Malioboro,Kauman Pakualaman Yogyakarta,,,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+34,Yogyakarta,Desa Wisata Sungai Code Jogja Kota,Kawasan Malioboro,Kauman Pakualaman Yogyakarta,,,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+34,Yogyakarta,Desa Wisata Sungai Code Jogja Kota,Kawasan Malioboro,Kauman Pakualaman Yogyakarta,,,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+34,Yogyakarta,Desa Wisata Sungai Code Jogja Kota,Kawasan Malioboro,Kauman Pakualaman Yogyakarta,,,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+34,Yogyakarta,Desa Wisata Sungai Code Jogja Kota,Kawasan Malioboro,Kauman Pakualaman Yogyakarta,,,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+34,Yogyakarta,Desa Wisata Sungai Code Jogja Kota,Kawasan Malioboro,Kauman Pakualaman Yogyakarta,,,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+34,Yogyakarta,Desa Wisata Sungai Code Jogja Kota,Kawasan Malioboro,Kauman Pakualaman Yogyakarta,,,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+36,Yogyakarta,Jurang Tembelan Kanigoro,Lava Bantal,Watu Goyang,Watu Lumbung,,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+36,Yogyakarta,Jurang Tembelan Kanigoro,Lava Bantal,Watu Goyang,Watu Lumbung,,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+36,Yogyakarta,Jurang Tembelan Kanigoro,Lava Bantal,Watu Goyang,Watu Lumbung,,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+36,Yogyakarta,Jurang Tembelan Kanigoro,Lava Bantal,Watu Goyang,Watu Lumbung,,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+36,Yogyakarta,Jurang Tembelan Kanigoro,Lava Bantal,Watu Goyang,Watu Lumbung,,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+36,Yogyakarta,Jurang Tembelan Kanigoro,Lava Bantal,Watu Goyang,Watu Lumbung,,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+36,Yogyakarta,Jurang Tembelan Kanigoro,Lava Bantal,Watu Goyang,Watu Lumbung,,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+37,Yogyakarta,De Mata Museum Jogja,Kampung Wisata Kadipaten,Tebing Breksi,Bentara Budaya Yogyakarta (BBY),,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+37,Yogyakarta,De Mata Museum Jogja,Kampung Wisata Kadipaten,Tebing Breksi,Bentara Budaya Yogyakarta (BBY),,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+37,Yogyakarta,De Mata Museum Jogja,Kampung Wisata Kadipaten,Tebing Breksi,Bentara Budaya Yogyakarta (BBY),,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+37,Yogyakarta,De Mata Museum Jogja,Kampung Wisata Kadipaten,Tebing Breksi,Bentara Budaya Yogyakarta (BBY),,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+37,Yogyakarta,De Mata Museum Jogja,Kampung Wisata Kadipaten,Tebing Breksi,Bentara Budaya Yogyakarta (BBY),,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+37,Yogyakarta,De Mata Museum Jogja,Kampung Wisata Kadipaten,Tebing Breksi,Bentara Budaya Yogyakarta (BBY),,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+37,Yogyakarta,De Mata Museum Jogja,Kampung Wisata Kadipaten,Tebing Breksi,Bentara Budaya Yogyakarta (BBY),,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+38,Yogyakarta,Watu Lumbung,Bunker Kaliadem Merapi,Goa Rancang Kencono,Pintoe Langit Dahromo,Wisata Kaliurang,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+38,Yogyakarta,Watu Lumbung,Bunker Kaliadem Merapi,Goa Rancang Kencono,Pintoe Langit Dahromo,Wisata Kaliurang,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+38,Yogyakarta,Watu Lumbung,Bunker Kaliadem Merapi,Goa Rancang Kencono,Pintoe Langit Dahromo,Wisata Kaliurang,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+38,Yogyakarta,Watu Lumbung,Bunker Kaliadem Merapi,Goa Rancang Kencono,Pintoe Langit Dahromo,Wisata Kaliurang,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+38,Yogyakarta,Watu Lumbung,Bunker Kaliadem Merapi,Goa Rancang Kencono,Pintoe Langit Dahromo,Wisata Kaliurang,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+38,Yogyakarta,Watu Lumbung,Bunker Kaliadem Merapi,Goa Rancang Kencono,Pintoe Langit Dahromo,Wisata Kaliurang,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+38,Yogyakarta,Watu Lumbung,Bunker Kaliadem Merapi,Goa Rancang Kencono,Pintoe Langit Dahromo,Wisata Kaliurang,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+39,Yogyakarta,Sindu Kusuma Edupark (SKE),Taman Pelangi Yogyakarta,The Lost World Castle,The World Landmarks - Merapi Park Yogyakarta,,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+39,Yogyakarta,Sindu Kusuma Edupark (SKE),Taman Pelangi Yogyakarta,The Lost World Castle,The World Landmarks - Merapi Park Yogyakarta,,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+39,Yogyakarta,Sindu Kusuma Edupark (SKE),Taman Pelangi Yogyakarta,The Lost World Castle,The World Landmarks - Merapi Park Yogyakarta,,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+39,Yogyakarta,Sindu Kusuma Edupark (SKE),Taman Pelangi Yogyakarta,The Lost World Castle,The World Landmarks - Merapi Park Yogyakarta,,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+39,Yogyakarta,Sindu Kusuma Edupark (SKE),Taman Pelangi Yogyakarta,The Lost World Castle,The World Landmarks - Merapi Park Yogyakarta,,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+39,Yogyakarta,Sindu Kusuma Edupark (SKE),Taman Pelangi Yogyakarta,The Lost World Castle,The World Landmarks - Merapi Park Yogyakarta,,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+39,Yogyakarta,Sindu Kusuma Edupark (SKE),Taman Pelangi Yogyakarta,The Lost World Castle,The World Landmarks - Merapi Park Yogyakarta,,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+40,Yogyakarta,Pasar Beringharjo,Pasar Kebon Empring Bintaran,Kawasan Wisata Sosrowijayan,,,2025-01-01,26.4,31.2,23.2,14.5,-7.7956,110.3695
+40,Yogyakarta,Pasar Beringharjo,Pasar Kebon Empring Bintaran,Kawasan Wisata Sosrowijayan,,,2025-01-02,26.2,30.6,23.5,1.6,-7.7956,110.3695
+40,Yogyakarta,Pasar Beringharjo,Pasar Kebon Empring Bintaran,Kawasan Wisata Sosrowijayan,,,2025-01-03,26.1,29.7,22.5,1.7,-7.7956,110.3695
+40,Yogyakarta,Pasar Beringharjo,Pasar Kebon Empring Bintaran,Kawasan Wisata Sosrowijayan,,,2025-01-04,25.7,29.6,22.8,3.3,-7.7956,110.3695
+40,Yogyakarta,Pasar Beringharjo,Pasar Kebon Empring Bintaran,Kawasan Wisata Sosrowijayan,,,2025-01-05,24.4,26.3,22.6,10.4,-7.7956,110.3695
+40,Yogyakarta,Pasar Beringharjo,Pasar Kebon Empring Bintaran,Kawasan Wisata Sosrowijayan,,,2025-01-06,24.9,28.3,22.0,9.6,-7.7956,110.3695
+40,Yogyakarta,Pasar Beringharjo,Pasar Kebon Empring Bintaran,Kawasan Wisata Sosrowijayan,,,2025-01-07,25.3,29.9,22.4,8.7,-7.7956,110.3695
+41,Bandung,Dago Dreampark,Orchid Forest Cikole,Jendela Alam,Sudut Pandang Bandung,,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+41,Bandung,Dago Dreampark,Orchid Forest Cikole,Jendela Alam,Sudut Pandang Bandung,,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+41,Bandung,Dago Dreampark,Orchid Forest Cikole,Jendela Alam,Sudut Pandang Bandung,,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+41,Bandung,Dago Dreampark,Orchid Forest Cikole,Jendela Alam,Sudut Pandang Bandung,,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+41,Bandung,Dago Dreampark,Orchid Forest Cikole,Jendela Alam,Sudut Pandang Bandung,,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+41,Bandung,Dago Dreampark,Orchid Forest Cikole,Jendela Alam,Sudut Pandang Bandung,,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+41,Bandung,Dago Dreampark,Orchid Forest Cikole,Jendela Alam,Sudut Pandang Bandung,,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+42,Bandung,Gunung Tangkuban Perahu,Gunung Papandayan,Gunung Manglayang,Curug Dago,Curug Batu Templek,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+42,Bandung,Gunung Tangkuban Perahu,Gunung Papandayan,Gunung Manglayang,Curug Dago,Curug Batu Templek,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+42,Bandung,Gunung Tangkuban Perahu,Gunung Papandayan,Gunung Manglayang,Curug Dago,Curug Batu Templek,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+42,Bandung,Gunung Tangkuban Perahu,Gunung Papandayan,Gunung Manglayang,Curug Dago,Curug Batu Templek,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+42,Bandung,Gunung Tangkuban Perahu,Gunung Papandayan,Gunung Manglayang,Curug Dago,Curug Batu Templek,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+42,Bandung,Gunung Tangkuban Perahu,Gunung Papandayan,Gunung Manglayang,Curug Dago,Curug Batu Templek,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+42,Bandung,Gunung Tangkuban Perahu,Gunung Papandayan,Gunung Manglayang,Curug Dago,Curug Batu Templek,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+43,Bandung,Museum Geologi Bandung,Museum Sri Baduga,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+43,Bandung,Museum Geologi Bandung,Museum Sri Baduga,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+43,Bandung,Museum Geologi Bandung,Museum Sri Baduga,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+43,Bandung,Museum Geologi Bandung,Museum Sri Baduga,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+43,Bandung,Museum Geologi Bandung,Museum Sri Baduga,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+43,Bandung,Museum Geologi Bandung,Museum Sri Baduga,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+43,Bandung,Museum Geologi Bandung,Museum Sri Baduga,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+44,Bandung,Museum Konferensi Asia Afrika,Monumen Perjuangan Rakyat Jawa Barat,Museum Mandala Wangsit Siliwangi,Taman Sejarah Bandung,,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+44,Bandung,Museum Konferensi Asia Afrika,Monumen Perjuangan Rakyat Jawa Barat,Museum Mandala Wangsit Siliwangi,Taman Sejarah Bandung,,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+44,Bandung,Museum Konferensi Asia Afrika,Monumen Perjuangan Rakyat Jawa Barat,Museum Mandala Wangsit Siliwangi,Taman Sejarah Bandung,,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+44,Bandung,Museum Konferensi Asia Afrika,Monumen Perjuangan Rakyat Jawa Barat,Museum Mandala Wangsit Siliwangi,Taman Sejarah Bandung,,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+44,Bandung,Museum Konferensi Asia Afrika,Monumen Perjuangan Rakyat Jawa Barat,Museum Mandala Wangsit Siliwangi,Taman Sejarah Bandung,,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+44,Bandung,Museum Konferensi Asia Afrika,Monumen Perjuangan Rakyat Jawa Barat,Museum Mandala Wangsit Siliwangi,Taman Sejarah Bandung,,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+44,Bandung,Museum Konferensi Asia Afrika,Monumen Perjuangan Rakyat Jawa Barat,Museum Mandala Wangsit Siliwangi,Taman Sejarah Bandung,,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+45,Bandung,Kyotoku Floating Market,Mountain View Golf Club,Trans Studio Bandung,,,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+45,Bandung,Kyotoku Floating Market,Mountain View Golf Club,Trans Studio Bandung,,,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+45,Bandung,Kyotoku Floating Market,Mountain View Golf Club,Trans Studio Bandung,,,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+45,Bandung,Kyotoku Floating Market,Mountain View Golf Club,Trans Studio Bandung,,,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+45,Bandung,Kyotoku Floating Market,Mountain View Golf Club,Trans Studio Bandung,,,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+45,Bandung,Kyotoku Floating Market,Mountain View Golf Club,Trans Studio Bandung,,,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+45,Bandung,Kyotoku Floating Market,Mountain View Golf Club,Trans Studio Bandung,,,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+46,Bandung,Glamping Lakeside Rancabali,Taman Miniatur Kereta Api,Kota Mini,,,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+46,Bandung,Glamping Lakeside Rancabali,Taman Miniatur Kereta Api,Kota Mini,,,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+46,Bandung,Glamping Lakeside Rancabali,Taman Miniatur Kereta Api,Kota Mini,,,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+46,Bandung,Glamping Lakeside Rancabali,Taman Miniatur Kereta Api,Kota Mini,,,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+46,Bandung,Glamping Lakeside Rancabali,Taman Miniatur Kereta Api,Kota Mini,,,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+46,Bandung,Glamping Lakeside Rancabali,Taman Miniatur Kereta Api,Kota Mini,,,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+46,Bandung,Glamping Lakeside Rancabali,Taman Miniatur Kereta Api,Kota Mini,,,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+47,Bandung,Gereja Katedral Santo Petrus Bandung,Masjid Pusdai,Masjid Al-Imtizaj,,,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+47,Bandung,Gereja Katedral Santo Petrus Bandung,Masjid Pusdai,Masjid Al-Imtizaj,,,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+47,Bandung,Gereja Katedral Santo Petrus Bandung,Masjid Pusdai,Masjid Al-Imtizaj,,,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+47,Bandung,Gereja Katedral Santo Petrus Bandung,Masjid Pusdai,Masjid Al-Imtizaj,,,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+47,Bandung,Gereja Katedral Santo Petrus Bandung,Masjid Pusdai,Masjid Al-Imtizaj,,,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+47,Bandung,Gereja Katedral Santo Petrus Bandung,Masjid Pusdai,Masjid Al-Imtizaj,,,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+47,Bandung,Gereja Katedral Santo Petrus Bandung,Masjid Pusdai,Masjid Al-Imtizaj,,,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+48,Bandung,Caringin Tilu,Curug Anom,Bukit Jamur,Kebun Tanaman Obat Sari Alam,,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+48,Bandung,Caringin Tilu,Curug Anom,Bukit Jamur,Kebun Tanaman Obat Sari Alam,,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+48,Bandung,Caringin Tilu,Curug Anom,Bukit Jamur,Kebun Tanaman Obat Sari Alam,,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+48,Bandung,Caringin Tilu,Curug Anom,Bukit Jamur,Kebun Tanaman Obat Sari Alam,,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+48,Bandung,Caringin Tilu,Curug Anom,Bukit Jamur,Kebun Tanaman Obat Sari Alam,,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+48,Bandung,Caringin Tilu,Curug Anom,Bukit Jamur,Kebun Tanaman Obat Sari Alam,,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+48,Bandung,Caringin Tilu,Curug Anom,Bukit Jamur,Kebun Tanaman Obat Sari Alam,,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+49,Bandung,NuArt Sculpture Park,Pesona Nirwana Waterpark & Cottages,Panama Park 825,Water Park Bandung Indah,Chingu Cafe Little Seoul,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+49,Bandung,NuArt Sculpture Park,Pesona Nirwana Waterpark & Cottages,Panama Park 825,Water Park Bandung Indah,Chingu Cafe Little Seoul,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+49,Bandung,NuArt Sculpture Park,Pesona Nirwana Waterpark & Cottages,Panama Park 825,Water Park Bandung Indah,Chingu Cafe Little Seoul,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+49,Bandung,NuArt Sculpture Park,Pesona Nirwana Waterpark & Cottages,Panama Park 825,Water Park Bandung Indah,Chingu Cafe Little Seoul,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+49,Bandung,NuArt Sculpture Park,Pesona Nirwana Waterpark & Cottages,Panama Park 825,Water Park Bandung Indah,Chingu Cafe Little Seoul,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+49,Bandung,NuArt Sculpture Park,Pesona Nirwana Waterpark & Cottages,Panama Park 825,Water Park Bandung Indah,Chingu Cafe Little Seoul,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+49,Bandung,NuArt Sculpture Park,Pesona Nirwana Waterpark & Cottages,Panama Park 825,Water Park Bandung Indah,Chingu Cafe Little Seoul,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+50,Bandung,Taman Hutan Raya Ir. H. Djuanda,Tebing Karaton,Kampung Korea Bandung,Kiara Artha Park,| Peta Park,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+50,Bandung,Taman Hutan Raya Ir. H. Djuanda,Tebing Karaton,Kampung Korea Bandung,Kiara Artha Park,| Peta Park,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+50,Bandung,Taman Hutan Raya Ir. H. Djuanda,Tebing Karaton,Kampung Korea Bandung,Kiara Artha Park,| Peta Park,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+50,Bandung,Taman Hutan Raya Ir. H. Djuanda,Tebing Karaton,Kampung Korea Bandung,Kiara Artha Park,| Peta Park,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+50,Bandung,Taman Hutan Raya Ir. H. Djuanda,Tebing Karaton,Kampung Korea Bandung,Kiara Artha Park,| Peta Park,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+50,Bandung,Taman Hutan Raya Ir. H. Djuanda,Tebing Karaton,Kampung Korea Bandung,Kiara Artha Park,| Peta Park,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+50,Bandung,Taman Hutan Raya Ir. H. Djuanda,Tebing Karaton,Kampung Korea Bandung,Kiara Artha Park,| Peta Park,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+51,Bandung,Situ Patenggang,Rainbow Garden,Kota Mini,,,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+51,Bandung,Situ Patenggang,Rainbow Garden,Kota Mini,,,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+51,Bandung,Situ Patenggang,Rainbow Garden,Kota Mini,,,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+51,Bandung,Situ Patenggang,Rainbow Garden,Kota Mini,,,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+51,Bandung,Situ Patenggang,Rainbow Garden,Kota Mini,,,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+51,Bandung,Situ Patenggang,Rainbow Garden,Kota Mini,,,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+51,Bandung,Situ Patenggang,Rainbow Garden,Kota Mini,,,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+52,Bandung,Taman Begonia,Curug Malela,Taman Kupu-Kupu Cihanjuang,Gua Pawon,Stone Garden Geopark,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+52,Bandung,Taman Begonia,Curug Malela,Taman Kupu-Kupu Cihanjuang,Gua Pawon,Stone Garden Geopark,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+52,Bandung,Taman Begonia,Curug Malela,Taman Kupu-Kupu Cihanjuang,Gua Pawon,Stone Garden Geopark,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+52,Bandung,Taman Begonia,Curug Malela,Taman Kupu-Kupu Cihanjuang,Gua Pawon,Stone Garden Geopark,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+52,Bandung,Taman Begonia,Curug Malela,Taman Kupu-Kupu Cihanjuang,Gua Pawon,Stone Garden Geopark,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+52,Bandung,Taman Begonia,Curug Malela,Taman Kupu-Kupu Cihanjuang,Gua Pawon,Stone Garden Geopark,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+52,Bandung,Taman Begonia,Curug Malela,Taman Kupu-Kupu Cihanjuang,Gua Pawon,Stone Garden Geopark,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+53,Bandung,Alun-Alun Kota Bandung,Taman Balai Kota Bandung,Teras Cikapundung BBWS,Taman Vanda,Ade Irma Suryani Nasution Traffic Park,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+53,Bandung,Alun-Alun Kota Bandung,Taman Balai Kota Bandung,Teras Cikapundung BBWS,Taman Vanda,Ade Irma Suryani Nasution Traffic Park,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+53,Bandung,Alun-Alun Kota Bandung,Taman Balai Kota Bandung,Teras Cikapundung BBWS,Taman Vanda,Ade Irma Suryani Nasution Traffic Park,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+53,Bandung,Alun-Alun Kota Bandung,Taman Balai Kota Bandung,Teras Cikapundung BBWS,Taman Vanda,Ade Irma Suryani Nasution Traffic Park,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+53,Bandung,Alun-Alun Kota Bandung,Taman Balai Kota Bandung,Teras Cikapundung BBWS,Taman Vanda,Ade Irma Suryani Nasution Traffic Park,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+53,Bandung,Alun-Alun Kota Bandung,Taman Balai Kota Bandung,Teras Cikapundung BBWS,Taman Vanda,Ade Irma Suryani Nasution Traffic Park,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+53,Bandung,Alun-Alun Kota Bandung,Taman Balai Kota Bandung,Teras Cikapundung BBWS,Taman Vanda,Ade Irma Suryani Nasution Traffic Park,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+54,Bandung,Rainbow Garden,Kota Mini,Rainbow Garden,Kota Mini,,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+54,Bandung,Rainbow Garden,Kota Mini,Rainbow Garden,Kota Mini,,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+54,Bandung,Rainbow Garden,Kota Mini,Rainbow Garden,Kota Mini,,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+54,Bandung,Rainbow Garden,Kota Mini,Rainbow Garden,Kota Mini,,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+54,Bandung,Rainbow Garden,Kota Mini,Rainbow Garden,Kota Mini,,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+54,Bandung,Rainbow Garden,Kota Mini,Rainbow Garden,Kota Mini,,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+54,Bandung,Rainbow Garden,Kota Mini,Rainbow Garden,Kota Mini,,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+55,Bandung,Masjid Raya Bandung,Taman Lansia,Monumen Bandung Lautan Api,Museum Pos Indonesia,,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+55,Bandung,Masjid Raya Bandung,Taman Lansia,Monumen Bandung Lautan Api,Museum Pos Indonesia,,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+55,Bandung,Masjid Raya Bandung,Taman Lansia,Monumen Bandung Lautan Api,Museum Pos Indonesia,,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+55,Bandung,Masjid Raya Bandung,Taman Lansia,Monumen Bandung Lautan Api,Museum Pos Indonesia,,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+55,Bandung,Masjid Raya Bandung,Taman Lansia,Monumen Bandung Lautan Api,Museum Pos Indonesia,,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+55,Bandung,Masjid Raya Bandung,Taman Lansia,Monumen Bandung Lautan Api,Museum Pos Indonesia,,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+55,Bandung,Masjid Raya Bandung,Taman Lansia,Monumen Bandung Lautan Api,Museum Pos Indonesia,,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+56,Bandung,Kawah Putih,Panghegar Waterboom Bandung,Saung Angklung Mang Udjo,,,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+56,Bandung,Kawah Putih,Panghegar Waterboom Bandung,Saung Angklung Mang Udjo,,,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+56,Bandung,Kawah Putih,Panghegar Waterboom Bandung,Saung Angklung Mang Udjo,,,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+56,Bandung,Kawah Putih,Panghegar Waterboom Bandung,Saung Angklung Mang Udjo,,,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+56,Bandung,Kawah Putih,Panghegar Waterboom Bandung,Saung Angklung Mang Udjo,,,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+56,Bandung,Kawah Putih,Panghegar Waterboom Bandung,Saung Angklung Mang Udjo,,,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+56,Bandung,Kawah Putih,Panghegar Waterboom Bandung,Saung Angklung Mang Udjo,,,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+57,Bandung,Museum Gedung Sate,Roemah Seni Sarasvati,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+57,Bandung,Museum Gedung Sate,Roemah Seni Sarasvati,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+57,Bandung,Museum Gedung Sate,Roemah Seni Sarasvati,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+57,Bandung,Museum Gedung Sate,Roemah Seni Sarasvati,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+57,Bandung,Museum Gedung Sate,Roemah Seni Sarasvati,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+57,Bandung,Museum Gedung Sate,Roemah Seni Sarasvati,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+57,Bandung,Museum Gedung Sate,Roemah Seni Sarasvati,Museum Pendidikan Nasional,Taman Film,Museum Nike Ardilla,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+58,Bandung,Kebun Binatang Bandung,Lembang Park & Zoo,Curug Cipanas,Tafso Barn,,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+58,Bandung,Kebun Binatang Bandung,Lembang Park & Zoo,Curug Cipanas,Tafso Barn,,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+58,Bandung,Kebun Binatang Bandung,Lembang Park & Zoo,Curug Cipanas,Tafso Barn,,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+58,Bandung,Kebun Binatang Bandung,Lembang Park & Zoo,Curug Cipanas,Tafso Barn,,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+58,Bandung,Kebun Binatang Bandung,Lembang Park & Zoo,Curug Cipanas,Tafso Barn,,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+58,Bandung,Kebun Binatang Bandung,Lembang Park & Zoo,Curug Cipanas,Tafso Barn,,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+58,Bandung,Kebun Binatang Bandung,Lembang Park & Zoo,Curug Cipanas,Tafso Barn,,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+59,Bandung,Kawasan Punclut,Lawangwangi Creative Space,Curug Tilu Leuwi Opat,Taman Budaya Jawa Barat,Curug Bugbrug,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+59,Bandung,Kawasan Punclut,Lawangwangi Creative Space,Curug Tilu Leuwi Opat,Taman Budaya Jawa Barat,Curug Bugbrug,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+59,Bandung,Kawasan Punclut,Lawangwangi Creative Space,Curug Tilu Leuwi Opat,Taman Budaya Jawa Barat,Curug Bugbrug,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+59,Bandung,Kawasan Punclut,Lawangwangi Creative Space,Curug Tilu Leuwi Opat,Taman Budaya Jawa Barat,Curug Bugbrug,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+59,Bandung,Kawasan Punclut,Lawangwangi Creative Space,Curug Tilu Leuwi Opat,Taman Budaya Jawa Barat,Curug Bugbrug,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+59,Bandung,Kawasan Punclut,Lawangwangi Creative Space,Curug Tilu Leuwi Opat,Taman Budaya Jawa Barat,Curug Bugbrug,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+59,Bandung,Kawasan Punclut,Lawangwangi Creative Space,Curug Tilu Leuwi Opat,Taman Budaya Jawa Barat,Curug Bugbrug,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+60,Bandung,Curug Dago,Curug Batu Templek,Curug Aseupan,Curug Anom,Curug Luhur Waterfall,2025-01-01,23.5,28.7,21.1,2.0,-6.9175,107.6191
+60,Bandung,Curug Dago,Curug Batu Templek,Curug Aseupan,Curug Anom,Curug Luhur Waterfall,2025-01-02,24.5,29.4,21.3,0.6,-6.9175,107.6191
+60,Bandung,Curug Dago,Curug Batu Templek,Curug Aseupan,Curug Anom,Curug Luhur Waterfall,2025-01-03,24.5,29.9,19.4,3.7,-6.9175,107.6191
+60,Bandung,Curug Dago,Curug Batu Templek,Curug Aseupan,Curug Anom,Curug Luhur Waterfall,2025-01-04,23.5,28.6,19.7,6.2,-6.9175,107.6191
+60,Bandung,Curug Dago,Curug Batu Templek,Curug Aseupan,Curug Anom,Curug Luhur Waterfall,2025-01-05,23.3,26.5,20.5,0.9,-6.9175,107.6191
+60,Bandung,Curug Dago,Curug Batu Templek,Curug Aseupan,Curug Anom,Curug Luhur Waterfall,2025-01-06,22.9,28.6,19.4,5.5,-6.9175,107.6191
+60,Bandung,Curug Dago,Curug Batu Templek,Curug Aseupan,Curug Anom,Curug Luhur Waterfall,2025-01-07,22.9,27.2,20.5,7.8,-6.9175,107.6191
+61,Semarang,Candi Gedong Songo,Lawang Sewu,Sam Poo Kong Temple,,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+61,Semarang,Candi Gedong Songo,Lawang Sewu,Sam Poo Kong Temple,,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+61,Semarang,Candi Gedong Songo,Lawang Sewu,Sam Poo Kong Temple,,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+61,Semarang,Candi Gedong Songo,Lawang Sewu,Sam Poo Kong Temple,,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+61,Semarang,Candi Gedong Songo,Lawang Sewu,Sam Poo Kong Temple,,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+61,Semarang,Candi Gedong Songo,Lawang Sewu,Sam Poo Kong Temple,,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+61,Semarang,Candi Gedong Songo,Lawang Sewu,Sam Poo Kong Temple,,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+62,Semarang,Grand Maerakaca,Kampung Pelangi,Desa Wisata Lembah Kalipancur,Taman Kasmaran,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+62,Semarang,Grand Maerakaca,Kampung Pelangi,Desa Wisata Lembah Kalipancur,Taman Kasmaran,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+62,Semarang,Grand Maerakaca,Kampung Pelangi,Desa Wisata Lembah Kalipancur,Taman Kasmaran,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+62,Semarang,Grand Maerakaca,Kampung Pelangi,Desa Wisata Lembah Kalipancur,Taman Kasmaran,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+62,Semarang,Grand Maerakaca,Kampung Pelangi,Desa Wisata Lembah Kalipancur,Taman Kasmaran,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+62,Semarang,Grand Maerakaca,Kampung Pelangi,Desa Wisata Lembah Kalipancur,Taman Kasmaran,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+62,Semarang,Grand Maerakaca,Kampung Pelangi,Desa Wisata Lembah Kalipancur,Taman Kasmaran,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+63,Semarang,Pantai Baruna,Pantai Marina,Pantai Cipta,,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+63,Semarang,Pantai Baruna,Pantai Marina,Pantai Cipta,,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+63,Semarang,Pantai Baruna,Pantai Marina,Pantai Cipta,,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+63,Semarang,Pantai Baruna,Pantai Marina,Pantai Cipta,,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+63,Semarang,Pantai Baruna,Pantai Marina,Pantai Cipta,,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+63,Semarang,Pantai Baruna,Pantai Marina,Pantai Cipta,,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+63,Semarang,Pantai Baruna,Pantai Marina,Pantai Cipta,,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+64,Semarang,Indonesia Kaya Park,Taman Pandanaran,Taman Srigunting,,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+64,Semarang,Indonesia Kaya Park,Taman Pandanaran,Taman Srigunting,,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+64,Semarang,Indonesia Kaya Park,Taman Pandanaran,Taman Srigunting,,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+64,Semarang,Indonesia Kaya Park,Taman Pandanaran,Taman Srigunting,,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+64,Semarang,Indonesia Kaya Park,Taman Pandanaran,Taman Srigunting,,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+64,Semarang,Indonesia Kaya Park,Taman Pandanaran,Taman Srigunting,,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+64,Semarang,Indonesia Kaya Park,Taman Pandanaran,Taman Srigunting,,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+65,Semarang,Jembatan Biru Ambarawa,Masjid Agung Ungaran,Tugu Muda Semarang,Taman Tabanas,Kampung Tematik Jawi,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+65,Semarang,Jembatan Biru Ambarawa,Masjid Agung Ungaran,Tugu Muda Semarang,Taman Tabanas,Kampung Tematik Jawi,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+65,Semarang,Jembatan Biru Ambarawa,Masjid Agung Ungaran,Tugu Muda Semarang,Taman Tabanas,Kampung Tematik Jawi,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+65,Semarang,Jembatan Biru Ambarawa,Masjid Agung Ungaran,Tugu Muda Semarang,Taman Tabanas,Kampung Tematik Jawi,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+65,Semarang,Jembatan Biru Ambarawa,Masjid Agung Ungaran,Tugu Muda Semarang,Taman Tabanas,Kampung Tematik Jawi,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+65,Semarang,Jembatan Biru Ambarawa,Masjid Agung Ungaran,Tugu Muda Semarang,Taman Tabanas,Kampung Tematik Jawi,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+65,Semarang,Jembatan Biru Ambarawa,Masjid Agung Ungaran,Tugu Muda Semarang,Taman Tabanas,Kampung Tematik Jawi,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+66,Semarang,Air Terjun Semirang,Obyek Wisata Goa Kreo,Watu Gunung Ungaran,Brown Canyon,Durian Gardens and Tourism Education Watu Simbar,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+66,Semarang,Air Terjun Semirang,Obyek Wisata Goa Kreo,Watu Gunung Ungaran,Brown Canyon,Durian Gardens and Tourism Education Watu Simbar,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+66,Semarang,Air Terjun Semirang,Obyek Wisata Goa Kreo,Watu Gunung Ungaran,Brown Canyon,Durian Gardens and Tourism Education Watu Simbar,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+66,Semarang,Air Terjun Semirang,Obyek Wisata Goa Kreo,Watu Gunung Ungaran,Brown Canyon,Durian Gardens and Tourism Education Watu Simbar,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+66,Semarang,Air Terjun Semirang,Obyek Wisata Goa Kreo,Watu Gunung Ungaran,Brown Canyon,Durian Gardens and Tourism Education Watu Simbar,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+66,Semarang,Air Terjun Semirang,Obyek Wisata Goa Kreo,Watu Gunung Ungaran,Brown Canyon,Durian Gardens and Tourism Education Watu Simbar,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+66,Semarang,Air Terjun Semirang,Obyek Wisata Goa Kreo,Watu Gunung Ungaran,Brown Canyon,Durian Gardens and Tourism Education Watu Simbar,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+67,Semarang,Saloka Theme Park,Water Blaster Bukit Candi Golf,Kampoeng Kopi Banaran,,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+67,Semarang,Saloka Theme Park,Water Blaster Bukit Candi Golf,Kampoeng Kopi Banaran,,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+67,Semarang,Saloka Theme Park,Water Blaster Bukit Candi Golf,Kampoeng Kopi Banaran,,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+67,Semarang,Saloka Theme Park,Water Blaster Bukit Candi Golf,Kampoeng Kopi Banaran,,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+67,Semarang,Saloka Theme Park,Water Blaster Bukit Candi Golf,Kampoeng Kopi Banaran,,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+67,Semarang,Saloka Theme Park,Water Blaster Bukit Candi Golf,Kampoeng Kopi Banaran,,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+67,Semarang,Saloka Theme Park,Water Blaster Bukit Candi Golf,Kampoeng Kopi Banaran,,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+68,Semarang,Water Blaster Bukit Candi Golf,Kampung Batik Gedong Semarang,Semarang Gallery,Flower Farm Setiya Aji,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+68,Semarang,Water Blaster Bukit Candi Golf,Kampung Batik Gedong Semarang,Semarang Gallery,Flower Farm Setiya Aji,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+68,Semarang,Water Blaster Bukit Candi Golf,Kampung Batik Gedong Semarang,Semarang Gallery,Flower Farm Setiya Aji,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+68,Semarang,Water Blaster Bukit Candi Golf,Kampung Batik Gedong Semarang,Semarang Gallery,Flower Farm Setiya Aji,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+68,Semarang,Water Blaster Bukit Candi Golf,Kampung Batik Gedong Semarang,Semarang Gallery,Flower Farm Setiya Aji,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+68,Semarang,Water Blaster Bukit Candi Golf,Kampung Batik Gedong Semarang,Semarang Gallery,Flower Farm Setiya Aji,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+68,Semarang,Water Blaster Bukit Candi Golf,Kampung Batik Gedong Semarang,Semarang Gallery,Flower Farm Setiya Aji,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+69,Semarang,Waduk Jatibarang,Wisata Lereng Kelir,Kampoeng Rawa,Wisata Eling Bening,Gua Maria Kerep Ambarawa,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+69,Semarang,Waduk Jatibarang,Wisata Lereng Kelir,Kampoeng Rawa,Wisata Eling Bening,Gua Maria Kerep Ambarawa,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+69,Semarang,Waduk Jatibarang,Wisata Lereng Kelir,Kampoeng Rawa,Wisata Eling Bening,Gua Maria Kerep Ambarawa,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+69,Semarang,Waduk Jatibarang,Wisata Lereng Kelir,Kampoeng Rawa,Wisata Eling Bening,Gua Maria Kerep Ambarawa,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+69,Semarang,Waduk Jatibarang,Wisata Lereng Kelir,Kampoeng Rawa,Wisata Eling Bening,Gua Maria Kerep Ambarawa,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+69,Semarang,Waduk Jatibarang,Wisata Lereng Kelir,Kampoeng Rawa,Wisata Eling Bening,Gua Maria Kerep Ambarawa,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+69,Semarang,Waduk Jatibarang,Wisata Lereng Kelir,Kampoeng Rawa,Wisata Eling Bening,Gua Maria Kerep Ambarawa,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+70,Semarang,Kampoeng Djadhoel Semarang,Pura Giri Natha,Old City 3D Trick Art Museum,Semarang Contemporary Art Gallery,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+70,Semarang,Kampoeng Djadhoel Semarang,Pura Giri Natha,Old City 3D Trick Art Museum,Semarang Contemporary Art Gallery,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+70,Semarang,Kampoeng Djadhoel Semarang,Pura Giri Natha,Old City 3D Trick Art Museum,Semarang Contemporary Art Gallery,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+70,Semarang,Kampoeng Djadhoel Semarang,Pura Giri Natha,Old City 3D Trick Art Museum,Semarang Contemporary Art Gallery,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+70,Semarang,Kampoeng Djadhoel Semarang,Pura Giri Natha,Old City 3D Trick Art Museum,Semarang Contemporary Art Gallery,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+70,Semarang,Kampoeng Djadhoel Semarang,Pura Giri Natha,Old City 3D Trick Art Museum,Semarang Contemporary Art Gallery,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+70,Semarang,Kampoeng Djadhoel Semarang,Pura Giri Natha,Old City 3D Trick Art Museum,Semarang Contemporary Art Gallery,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+71,Semarang,Wisata Lereng Kelir,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Hutan Pinus Kayon,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+71,Semarang,Wisata Lereng Kelir,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Hutan Pinus Kayon,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+71,Semarang,Wisata Lereng Kelir,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Hutan Pinus Kayon,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+71,Semarang,Wisata Lereng Kelir,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Hutan Pinus Kayon,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+71,Semarang,Wisata Lereng Kelir,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Hutan Pinus Kayon,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+71,Semarang,Wisata Lereng Kelir,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Hutan Pinus Kayon,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+71,Semarang,Wisata Lereng Kelir,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Hutan Pinus Kayon,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+72,Semarang,GPIB Immanuel Semarang (Gereja Blenduk),Masjid Kapal Semarang,Masjid Agung Ungaran,,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+72,Semarang,GPIB Immanuel Semarang (Gereja Blenduk),Masjid Kapal Semarang,Masjid Agung Ungaran,,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+72,Semarang,GPIB Immanuel Semarang (Gereja Blenduk),Masjid Kapal Semarang,Masjid Agung Ungaran,,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+72,Semarang,GPIB Immanuel Semarang (Gereja Blenduk),Masjid Kapal Semarang,Masjid Agung Ungaran,,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+72,Semarang,GPIB Immanuel Semarang (Gereja Blenduk),Masjid Kapal Semarang,Masjid Agung Ungaran,,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+72,Semarang,GPIB Immanuel Semarang (Gereja Blenduk),Masjid Kapal Semarang,Masjid Agung Ungaran,,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+72,Semarang,GPIB Immanuel Semarang (Gereja Blenduk),Masjid Kapal Semarang,Masjid Agung Ungaran,,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+73,Semarang,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Kota Lama Semarang,Semarang Chinatown,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+73,Semarang,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Kota Lama Semarang,Semarang Chinatown,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+73,Semarang,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Kota Lama Semarang,Semarang Chinatown,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+73,Semarang,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Kota Lama Semarang,Semarang Chinatown,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+73,Semarang,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Kota Lama Semarang,Semarang Chinatown,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+73,Semarang,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Kota Lama Semarang,Semarang Chinatown,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+73,Semarang,Monumen Palagan Ambarawa,Benteng Pendem,Museum Kereta Ambarawa,Kota Lama Semarang,Semarang Chinatown,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+74,Semarang,Kampung Pelangi,Hutan Wisata Tinjomoyo Semarang,Taman Kasmaran,,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+74,Semarang,Kampung Pelangi,Hutan Wisata Tinjomoyo Semarang,Taman Kasmaran,,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+74,Semarang,Kampung Pelangi,Hutan Wisata Tinjomoyo Semarang,Taman Kasmaran,,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+74,Semarang,Kampung Pelangi,Hutan Wisata Tinjomoyo Semarang,Taman Kasmaran,,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+74,Semarang,Kampung Pelangi,Hutan Wisata Tinjomoyo Semarang,Taman Kasmaran,,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+74,Semarang,Kampung Pelangi,Hutan Wisata Tinjomoyo Semarang,Taman Kasmaran,,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+74,Semarang,Kampung Pelangi,Hutan Wisata Tinjomoyo Semarang,Taman Kasmaran,,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+75,Semarang,Wisata Mangrove Tapak,Umbul Sidomukti,Wisata Alam Wana Wisata Penggaron,,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+75,Semarang,Wisata Mangrove Tapak,Umbul Sidomukti,Wisata Alam Wana Wisata Penggaron,,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+75,Semarang,Wisata Mangrove Tapak,Umbul Sidomukti,Wisata Alam Wana Wisata Penggaron,,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+75,Semarang,Wisata Mangrove Tapak,Umbul Sidomukti,Wisata Alam Wana Wisata Penggaron,,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+75,Semarang,Wisata Mangrove Tapak,Umbul Sidomukti,Wisata Alam Wana Wisata Penggaron,,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+75,Semarang,Wisata Mangrove Tapak,Umbul Sidomukti,Wisata Alam Wana Wisata Penggaron,,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+75,Semarang,Wisata Mangrove Tapak,Umbul Sidomukti,Wisata Alam Wana Wisata Penggaron,,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+76,Semarang,Candi Gedong Songo,Grand Maerakaca,Lawang Sewu,,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+76,Semarang,Candi Gedong Songo,Grand Maerakaca,Lawang Sewu,,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+76,Semarang,Candi Gedong Songo,Grand Maerakaca,Lawang Sewu,,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+76,Semarang,Candi Gedong Songo,Grand Maerakaca,Lawang Sewu,,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+76,Semarang,Candi Gedong Songo,Grand Maerakaca,Lawang Sewu,,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+76,Semarang,Candi Gedong Songo,Grand Maerakaca,Lawang Sewu,,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+76,Semarang,Candi Gedong Songo,Grand Maerakaca,Lawang Sewu,,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+77,Semarang,Tirto Argo Siwarak,Wisata Eling Bening,Semarang Chinatown,La Kana Chapel,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+77,Semarang,Tirto Argo Siwarak,Wisata Eling Bening,Semarang Chinatown,La Kana Chapel,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+77,Semarang,Tirto Argo Siwarak,Wisata Eling Bening,Semarang Chinatown,La Kana Chapel,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+77,Semarang,Tirto Argo Siwarak,Wisata Eling Bening,Semarang Chinatown,La Kana Chapel,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+77,Semarang,Tirto Argo Siwarak,Wisata Eling Bening,Semarang Chinatown,La Kana Chapel,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+77,Semarang,Tirto Argo Siwarak,Wisata Eling Bening,Semarang Chinatown,La Kana Chapel,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+77,Semarang,Tirto Argo Siwarak,Wisata Eling Bening,Semarang Chinatown,La Kana Chapel,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+78,Semarang,Pantai Baruna,Pantai Marina,Wisata Mangrove Tapak,Pantai Cipta,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+78,Semarang,Pantai Baruna,Pantai Marina,Wisata Mangrove Tapak,Pantai Cipta,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+78,Semarang,Pantai Baruna,Pantai Marina,Wisata Mangrove Tapak,Pantai Cipta,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+78,Semarang,Pantai Baruna,Pantai Marina,Wisata Mangrove Tapak,Pantai Cipta,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+78,Semarang,Pantai Baruna,Pantai Marina,Wisata Mangrove Tapak,Pantai Cipta,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+78,Semarang,Pantai Baruna,Pantai Marina,Wisata Mangrove Tapak,Pantai Cipta,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+78,Semarang,Pantai Baruna,Pantai Marina,Wisata Mangrove Tapak,Pantai Cipta,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+79,Semarang,Waduk Jatibarang,Kampoeng Rawa,Gua Maria Kerep Ambarawa,Kota Lama Semarang,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+79,Semarang,Waduk Jatibarang,Kampoeng Rawa,Gua Maria Kerep Ambarawa,Kota Lama Semarang,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+79,Semarang,Waduk Jatibarang,Kampoeng Rawa,Gua Maria Kerep Ambarawa,Kota Lama Semarang,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+79,Semarang,Waduk Jatibarang,Kampoeng Rawa,Gua Maria Kerep Ambarawa,Kota Lama Semarang,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+79,Semarang,Waduk Jatibarang,Kampoeng Rawa,Gua Maria Kerep Ambarawa,Kota Lama Semarang,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+79,Semarang,Waduk Jatibarang,Kampoeng Rawa,Gua Maria Kerep Ambarawa,Kota Lama Semarang,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+79,Semarang,Waduk Jatibarang,Kampoeng Rawa,Gua Maria Kerep Ambarawa,Kota Lama Semarang,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+80,Semarang,Desa Wisata Lembah Kalipancur,Masjid Kapal Semarang,Kota Lama Semarang,Brown Canyon,,2025-01-01,25.6,27.4,24.5,12.2,-6.9667,110.4167
+80,Semarang,Desa Wisata Lembah Kalipancur,Masjid Kapal Semarang,Kota Lama Semarang,Brown Canyon,,2025-01-02,25.9,27.3,24.3,2.1,-6.9667,110.4167
+80,Semarang,Desa Wisata Lembah Kalipancur,Masjid Kapal Semarang,Kota Lama Semarang,Brown Canyon,,2025-01-03,26.7,30.0,23.4,1.6,-6.9667,110.4167
+80,Semarang,Desa Wisata Lembah Kalipancur,Masjid Kapal Semarang,Kota Lama Semarang,Brown Canyon,,2025-01-04,26.5,29.3,23.8,2.6,-6.9667,110.4167
+80,Semarang,Desa Wisata Lembah Kalipancur,Masjid Kapal Semarang,Kota Lama Semarang,Brown Canyon,,2025-01-05,25.7,27.5,23.9,10.1,-6.9667,110.4167
+80,Semarang,Desa Wisata Lembah Kalipancur,Masjid Kapal Semarang,Kota Lama Semarang,Brown Canyon,,2025-01-06,25.8,28.5,23.6,11.4,-6.9667,110.4167
+80,Semarang,Desa Wisata Lembah Kalipancur,Masjid Kapal Semarang,Kota Lama Semarang,Brown Canyon,,2025-01-07,26.7,29.6,24.6,2.2,-6.9667,110.4167
+81,Surabaya,Taman Prestasi,Taman Keputran,Taman Bungkul,Taman Flora Bratang Surabaya,,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+81,Surabaya,Taman Prestasi,Taman Keputran,Taman Bungkul,Taman Flora Bratang Surabaya,,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+81,Surabaya,Taman Prestasi,Taman Keputran,Taman Bungkul,Taman Flora Bratang Surabaya,,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+81,Surabaya,Taman Prestasi,Taman Keputran,Taman Bungkul,Taman Flora Bratang Surabaya,,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+81,Surabaya,Taman Prestasi,Taman Keputran,Taman Bungkul,Taman Flora Bratang Surabaya,,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+81,Surabaya,Taman Prestasi,Taman Keputran,Taman Bungkul,Taman Flora Bratang Surabaya,,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+81,Surabaya,Taman Prestasi,Taman Keputran,Taman Bungkul,Taman Flora Bratang Surabaya,,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+82,Surabaya,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Museum TNI AL Loka Jala Crana,Keraton Surabaya,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+82,Surabaya,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Museum TNI AL Loka Jala Crana,Keraton Surabaya,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+82,Surabaya,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Museum TNI AL Loka Jala Crana,Keraton Surabaya,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+82,Surabaya,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Museum TNI AL Loka Jala Crana,Keraton Surabaya,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+82,Surabaya,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Museum TNI AL Loka Jala Crana,Keraton Surabaya,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+82,Surabaya,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Museum TNI AL Loka Jala Crana,Keraton Surabaya,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+82,Surabaya,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Museum TNI AL Loka Jala Crana,Keraton Surabaya,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+83,Surabaya,Masjid Muhammad Cheng Hoo,Masjid Nasional Al-Akbar,Klenteng Sanggar Agung,Patung Buddha Empat Rupa,Gereja Perawan Maria Tak Berdosa Surabaya,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+83,Surabaya,Masjid Muhammad Cheng Hoo,Masjid Nasional Al-Akbar,Klenteng Sanggar Agung,Patung Buddha Empat Rupa,Gereja Perawan Maria Tak Berdosa Surabaya,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+83,Surabaya,Masjid Muhammad Cheng Hoo,Masjid Nasional Al-Akbar,Klenteng Sanggar Agung,Patung Buddha Empat Rupa,Gereja Perawan Maria Tak Berdosa Surabaya,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+83,Surabaya,Masjid Muhammad Cheng Hoo,Masjid Nasional Al-Akbar,Klenteng Sanggar Agung,Patung Buddha Empat Rupa,Gereja Perawan Maria Tak Berdosa Surabaya,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+83,Surabaya,Masjid Muhammad Cheng Hoo,Masjid Nasional Al-Akbar,Klenteng Sanggar Agung,Patung Buddha Empat Rupa,Gereja Perawan Maria Tak Berdosa Surabaya,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+83,Surabaya,Masjid Muhammad Cheng Hoo,Masjid Nasional Al-Akbar,Klenteng Sanggar Agung,Patung Buddha Empat Rupa,Gereja Perawan Maria Tak Berdosa Surabaya,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+83,Surabaya,Masjid Muhammad Cheng Hoo,Masjid Nasional Al-Akbar,Klenteng Sanggar Agung,Patung Buddha Empat Rupa,Gereja Perawan Maria Tak Berdosa Surabaya,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+84,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Atlantis Land Surabaya,,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+84,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Atlantis Land Surabaya,,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+84,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Atlantis Land Surabaya,,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+84,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Atlantis Land Surabaya,,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+84,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Atlantis Land Surabaya,,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+84,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Atlantis Land Surabaya,,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+84,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Atlantis Land Surabaya,,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+85,Surabaya,Air Mancur Menari,Monumen Kapal Selam,Pantai Ria Kenjeran,,,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+85,Surabaya,Air Mancur Menari,Monumen Kapal Selam,Pantai Ria Kenjeran,,,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+85,Surabaya,Air Mancur Menari,Monumen Kapal Selam,Pantai Ria Kenjeran,,,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+85,Surabaya,Air Mancur Menari,Monumen Kapal Selam,Pantai Ria Kenjeran,,,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+85,Surabaya,Air Mancur Menari,Monumen Kapal Selam,Pantai Ria Kenjeran,,,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+85,Surabaya,Air Mancur Menari,Monumen Kapal Selam,Pantai Ria Kenjeran,,,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+85,Surabaya,Air Mancur Menari,Monumen Kapal Selam,Pantai Ria Kenjeran,,,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+86,Surabaya,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Balai Kota Surabaya,Museum Mpu Tantular,,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+86,Surabaya,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Balai Kota Surabaya,Museum Mpu Tantular,,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+86,Surabaya,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Balai Kota Surabaya,Museum Mpu Tantular,,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+86,Surabaya,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Balai Kota Surabaya,Museum Mpu Tantular,,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+86,Surabaya,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Balai Kota Surabaya,Museum Mpu Tantular,,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+86,Surabaya,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Balai Kota Surabaya,Museum Mpu Tantular,,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+86,Surabaya,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Balai Kota Surabaya,Museum Mpu Tantular,,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+87,Surabaya,Surabaya North Quay,Waterpark Kenjeran Surabaya,| Food Junction Grand Pakuwon,,,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+87,Surabaya,Surabaya North Quay,Waterpark Kenjeran Surabaya,| Food Junction Grand Pakuwon,,,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+87,Surabaya,Surabaya North Quay,Waterpark Kenjeran Surabaya,| Food Junction Grand Pakuwon,,,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+87,Surabaya,Surabaya North Quay,Waterpark Kenjeran Surabaya,| Food Junction Grand Pakuwon,,,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+87,Surabaya,Surabaya North Quay,Waterpark Kenjeran Surabaya,| Food Junction Grand Pakuwon,,,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+87,Surabaya,Surabaya North Quay,Waterpark Kenjeran Surabaya,| Food Junction Grand Pakuwon,,,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+87,Surabaya,Surabaya North Quay,Waterpark Kenjeran Surabaya,| Food Junction Grand Pakuwon,,,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+88,Surabaya,Taman Buah Surabaya,Taman Pelangi,Taman Barunawati,Taman Mundu,,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+88,Surabaya,Taman Buah Surabaya,Taman Pelangi,Taman Barunawati,Taman Mundu,,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+88,Surabaya,Taman Buah Surabaya,Taman Pelangi,Taman Barunawati,Taman Mundu,,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+88,Surabaya,Taman Buah Surabaya,Taman Pelangi,Taman Barunawati,Taman Mundu,,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+88,Surabaya,Taman Buah Surabaya,Taman Pelangi,Taman Barunawati,Taman Mundu,,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+88,Surabaya,Taman Buah Surabaya,Taman Pelangi,Taman Barunawati,Taman Mundu,,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+88,Surabaya,Taman Buah Surabaya,Taman Pelangi,Taman Barunawati,Taman Mundu,,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+89,Surabaya,Rumah Batik,Jembatan Merah,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+89,Surabaya,Rumah Batik,Jembatan Merah,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+89,Surabaya,Rumah Batik,Jembatan Merah,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+89,Surabaya,Rumah Batik,Jembatan Merah,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+89,Surabaya,Rumah Batik,Jembatan Merah,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+89,Surabaya,Rumah Batik,Jembatan Merah,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+89,Surabaya,Rumah Batik,Jembatan Merah,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+90,Surabaya,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,Monumen Bambu Runcing Surabaya,House of Sampoerna,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+90,Surabaya,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,Monumen Bambu Runcing Surabaya,House of Sampoerna,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+90,Surabaya,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,Monumen Bambu Runcing Surabaya,House of Sampoerna,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+90,Surabaya,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,Monumen Bambu Runcing Surabaya,House of Sampoerna,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+90,Surabaya,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,Monumen Bambu Runcing Surabaya,House of Sampoerna,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+90,Surabaya,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,Monumen Bambu Runcing Surabaya,House of Sampoerna,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+90,Surabaya,Monumen Tugu Pahlawan,Monumen Jalesveva Jayamahe,Patung Sura dan Buaya,Monumen Bambu Runcing Surabaya,House of Sampoerna,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+91,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Air Mancur Menari Kenjeran,,,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+91,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Air Mancur Menari Kenjeran,,,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+91,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Air Mancur Menari Kenjeran,,,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+91,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Air Mancur Menari Kenjeran,,,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+91,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Air Mancur Menari Kenjeran,,,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+91,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Air Mancur Menari Kenjeran,,,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+91,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Air Mancur Menari Kenjeran,,,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+92,Surabaya,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Taman Air Mancur Menari Kenjeran,,,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+92,Surabaya,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Taman Air Mancur Menari Kenjeran,,,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+92,Surabaya,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Taman Air Mancur Menari Kenjeran,,,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+92,Surabaya,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Taman Air Mancur Menari Kenjeran,,,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+92,Surabaya,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Taman Air Mancur Menari Kenjeran,,,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+92,Surabaya,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Taman Air Mancur Menari Kenjeran,,,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+92,Surabaya,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Taman Air Mancur Menari Kenjeran,,,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+93,Surabaya,Museum TNI AL Loka Jala Crana,Klenteng Sanggar Agung,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Taman Hiburan Rakyat,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+93,Surabaya,Museum TNI AL Loka Jala Crana,Klenteng Sanggar Agung,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Taman Hiburan Rakyat,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+93,Surabaya,Museum TNI AL Loka Jala Crana,Klenteng Sanggar Agung,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Taman Hiburan Rakyat,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+93,Surabaya,Museum TNI AL Loka Jala Crana,Klenteng Sanggar Agung,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Taman Hiburan Rakyat,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+93,Surabaya,Museum TNI AL Loka Jala Crana,Klenteng Sanggar Agung,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Taman Hiburan Rakyat,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+93,Surabaya,Museum TNI AL Loka Jala Crana,Klenteng Sanggar Agung,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Taman Hiburan Rakyat,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+93,Surabaya,Museum TNI AL Loka Jala Crana,Klenteng Sanggar Agung,Museum Sepuluh Nopember Kota Surabaya,Museum Kesehatan Dr. Adhyatma,Taman Hiburan Rakyat,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+94,Surabaya,Taman Buah Surabaya,Taman Pelangi,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+94,Surabaya,Taman Buah Surabaya,Taman Pelangi,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+94,Surabaya,Taman Buah Surabaya,Taman Pelangi,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+94,Surabaya,Taman Buah Surabaya,Taman Pelangi,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+94,Surabaya,Taman Buah Surabaya,Taman Pelangi,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+94,Surabaya,Taman Buah Surabaya,Taman Pelangi,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+94,Surabaya,Taman Buah Surabaya,Taman Pelangi,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+95,Surabaya,Museum TNI AL Loka Jala Crana,Taman Hiburan Rakyat,Museum De Javasche Bank,Museum Mpu Tantular,,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+95,Surabaya,Museum TNI AL Loka Jala Crana,Taman Hiburan Rakyat,Museum De Javasche Bank,Museum Mpu Tantular,,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+95,Surabaya,Museum TNI AL Loka Jala Crana,Taman Hiburan Rakyat,Museum De Javasche Bank,Museum Mpu Tantular,,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+95,Surabaya,Museum TNI AL Loka Jala Crana,Taman Hiburan Rakyat,Museum De Javasche Bank,Museum Mpu Tantular,,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+95,Surabaya,Museum TNI AL Loka Jala Crana,Taman Hiburan Rakyat,Museum De Javasche Bank,Museum Mpu Tantular,,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+95,Surabaya,Museum TNI AL Loka Jala Crana,Taman Hiburan Rakyat,Museum De Javasche Bank,Museum Mpu Tantular,,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+95,Surabaya,Museum TNI AL Loka Jala Crana,Taman Hiburan Rakyat,Museum De Javasche Bank,Museum Mpu Tantular,,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+96,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+96,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+96,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+96,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+96,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+96,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+96,Surabaya,Ekowisata Mangrove Wonorejo,Taman Harmoni Keputih,Taman Kunang-Kunang,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+97,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Food Junction Grand Pakuwon,| Atlantis Land Surabaya,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+97,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Food Junction Grand Pakuwon,| Atlantis Land Surabaya,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+97,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Food Junction Grand Pakuwon,| Atlantis Land Surabaya,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+97,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Food Junction Grand Pakuwon,| Atlantis Land Surabaya,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+97,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Food Junction Grand Pakuwon,| Atlantis Land Surabaya,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+97,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Food Junction Grand Pakuwon,| Atlantis Land Surabaya,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+97,Surabaya,Ciputra Waterpark,Kenjeran Park,Kebun Binatang Surabaya,Food Junction Grand Pakuwon,| Atlantis Land Surabaya,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+98,Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Taman Hiburan Rakyat,Taman Bungkul,Taman Flora Bratang Surabaya,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+98,Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Taman Hiburan Rakyat,Taman Bungkul,Taman Flora Bratang Surabaya,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+98,Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Taman Hiburan Rakyat,Taman Bungkul,Taman Flora Bratang Surabaya,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+98,Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Taman Hiburan Rakyat,Taman Bungkul,Taman Flora Bratang Surabaya,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+98,Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Taman Hiburan Rakyat,Taman Bungkul,Taman Flora Bratang Surabaya,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+98,Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Taman Hiburan Rakyat,Taman Bungkul,Taman Flora Bratang Surabaya,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+98,Surabaya,Museum Kesehatan Dr. Adhyatma,Patung Buddha Empat Rupa,Taman Hiburan Rakyat,Taman Bungkul,Taman Flora Bratang Surabaya,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+99,Surabaya,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Museum Mpu Tantular,Taman Air Mancur Menari Kenjeran,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+99,Surabaya,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Museum Mpu Tantular,Taman Air Mancur Menari Kenjeran,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+99,Surabaya,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Museum Mpu Tantular,Taman Air Mancur Menari Kenjeran,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+99,Surabaya,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Museum Mpu Tantular,Taman Air Mancur Menari Kenjeran,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+99,Surabaya,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Museum Mpu Tantular,Taman Air Mancur Menari Kenjeran,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+99,Surabaya,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Museum Mpu Tantular,Taman Air Mancur Menari Kenjeran,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+99,Surabaya,Taman Ekspresi Dan Perpustakaan,Museum De Javasche Bank,Surabaya Museum (Gedung Siola),Museum Mpu Tantular,Taman Air Mancur Menari Kenjeran,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521
+100,Surabaya,Taman Buah Surabaya,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,Taman Mundu,2025-01-01,25.6,27.9,24.4,46.7,-7.2575,112.7521
+100,Surabaya,Taman Buah Surabaya,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,Taman Mundu,2025-01-02,26.1,29.5,24.4,15.0,-7.2575,112.7521
+100,Surabaya,Taman Buah Surabaya,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,Taman Mundu,2025-01-03,27.2,31.7,24.0,1.6,-7.2575,112.7521
+100,Surabaya,Taman Buah Surabaya,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,Taman Mundu,2025-01-04,26.6,30.5,24.7,9.0,-7.2575,112.7521
+100,Surabaya,Taman Buah Surabaya,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,Taman Mundu,2025-01-05,26.3,30.1,24.4,17.4,-7.2575,112.7521
+100,Surabaya,Taman Buah Surabaya,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,Taman Mundu,2025-01-06,26.3,30.9,24.2,14.4,-7.2575,112.7521
+100,Surabaya,Taman Buah Surabaya,Hutan Bambu Keputih,Taman Barunawati,Kebun Bibit Wonorejo,Taman Mundu,2025-01-07,26.6,29.6,24.7,10.5,-7.2575,112.7521

@@ -1,0 +1,7 @@
+File,Source,Access_Date,MD5,Size_Bytes
+data/raw/package_tourism_source.csv,Dataset paket wisata (Kaggle: Indonesia Tourism Destination),2026-11-27 06:52:56,620cfbcfa2d5f57726a941bca67ecae5,9905
+data/processed/package_tourism_clean.csv,Hasil pembersihan notebook,2026-11-27 06:52:56,b7323cb33c256d84116d24aef87581c2,9645
+data/raw/open_meteo_weather.csv,https://archive-api.open-meteo.com/v1/archive,2026-11-27 06:52:56,4d0d8066133fcd933c4ca1892118609d,2074
+data/processed/package_tourism_weather_merged.csv,Hasil merge notebook,2026-11-27 06:52:56,c2fc1945e9eea242a1e1f490e73e410f,99912
+data/processed/summary_city_package_weather.csv,Ringkasan notebook,2026-11-27 06:52:56,69f800457373885b3274dce9f291e217,191
+data/raw/scraped_indonesia_cities.csv,https://en.wikipedia.org/wiki/List_of_cities_in_Indonesia,2026-11-27 06:52:56,0bcd9444aefb7de07d954c02f7838f66,6215
