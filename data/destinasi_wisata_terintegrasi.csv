@@ -1,0 +1,70 @@
+id_destinasi,nama_destinasi,provinsi,kategori,pengunjung_bulanan,rating,indeks_kebersihan,ulasan_bintang_5
+102,Destinasi Wisata 2,Jawa Barat,Alam,5732,4.4,8.1,8500
+103,Destinasi Wisata 3,Jawa Timur,Sejarah,2353,4.0,8.7,9100
+105,Destinasi Wisata 5,DI Yogyakarta,Budaya,7085,4.6,9.0,11200
+106,Destinasi Wisata 6,Jawa Timur,Sejarah,13351,4.8,8.7,9100
+107,Destinasi Wisata 7,Jawa Timur,Budaya,1791,4.8,8.7,9100
+109,Destinasi Wisata 9,DKI Jakarta,Religi,12149,4.5,8.5,9800
+110,Destinasi Wisata 10,DI Yogyakarta,Religi,8054,3.6,9.0,11200
+112,Destinasi Wisata 12,DI Yogyakarta,Sejarah,2136,4.8,9.0,11200
+113,Destinasi Wisata 13,DI Yogyakarta,Alam,4196,4.4,9.0,11200
+114,Destinasi Wisata 14,Jawa Timur,Sejarah,11691,3.5,8.7,9100
+115,Destinasi Wisata 15,Jawa Barat,Sejarah,11844,3.7,8.1,8500
+116,Destinasi Wisata 16,DI Yogyakarta,Alam,1198,4.5,9.0,11200
+118,Destinasi Wisata 18,Jawa Timur,Alam,12789,3.7,8.7,9100
+119,Destinasi Wisata 19,DKI Jakarta,Alam,5237,4.3,8.5,9800
+120,Destinasi Wisata 20,Jawa Barat,Religi,14377,4.5,8.1,8500
+123,Destinasi Wisata 23,DKI Jakarta,Alam,6355,4.6,8.5,9800
+124,Destinasi Wisata 24,Jawa Barat,Kuliner,7892,3.9,8.1,8500
+125,Destinasi Wisata 25,Jawa Timur,Kuliner,7028,4.0,8.7,9100
+126,Destinasi Wisata 26,Bali,Alam,12166,4.6,9.2,12500
+127,Destinasi Wisata 27,Jawa Barat,Kuliner,14449,4.5,8.1,8500
+128,Destinasi Wisata 28,DKI Jakarta,Sejarah,5749,4.8,8.5,9800
+130,Destinasi Wisata 30,Jawa Timur,Budaya,2207,4.4,8.7,9100
+131,Destinasi Wisata 31,Jawa Barat,Alam,11469,3.6,8.1,8500
+132,Destinasi Wisata 32,Bali,Religi,6291,4.1,9.2,12500
+133,Destinasi Wisata 33,Bali,Alam,10425,3.9,9.2,12500
+134,Destinasi Wisata 34,DI Yogyakarta,Religi,6035,3.9,9.0,11200
+135,Destinasi Wisata 35,DI Yogyakarta,Budaya,5431,5.0,9.0,11200
+137,Destinasi Wisata 37,DKI Jakarta,Sejarah,702,4.8,8.5,9800
+138,Destinasi Wisata 38,Jawa Barat,Kuliner,11947,4.4,8.1,8500
+139,Destinasi Wisata 39,Jawa Barat,Religi,4718,4.7,8.1,8500
+145,Destinasi Wisata 45,DI Yogyakarta,Kuliner,3431,3.9,9.0,11200
+146,Destinasi Wisata 46,Jawa Barat,Alam,8277,3.5,8.1,8500
+148,Destinasi Wisata 48,Jawa Barat,Budaya,7625,3.8,8.1,8500
+149,Destinasi Wisata 49,Bali,Kuliner,2430,4.9,9.2,12500
+150,Destinasi Wisata 50,DI Yogyakarta,Alam,12274,4.9,9.0,11200
+151,Destinasi Wisata 51,Jawa Timur,Budaya,6787,4.9,8.7,9100
+152,Destinasi Wisata 52,DI Yogyakarta,Budaya,9300,4.1,9.0,11200
+154,Destinasi Wisata 54,Jawa Timur,Sejarah,9839,4.9,8.7,9100
+155,Destinasi Wisata 55,Bali,Kuliner,4782,4.1,9.2,12500
+157,Destinasi Wisata 57,DKI Jakarta,Religi,3011,4.9,8.5,9800
+158,Destinasi Wisata 58,Jawa Barat,Sejarah,10486,4.8,8.1,8500
+159,Destinasi Wisata 59,Bali,Religi,1159,3.9,9.2,12500
+160,Destinasi Wisata 60,Jawa Barat,Sejarah,3311,4.1,8.1,8500
+162,Destinasi Wisata 62,DKI Jakarta,Kuliner,14743,4.0,8.5,9800
+163,Destinasi Wisata 63,DKI Jakarta,Sejarah,7046,3.8,8.5,9800
+164,Destinasi Wisata 64,Bali,Religi,10061,4.3,9.2,12500
+165,Destinasi Wisata 65,DKI Jakarta,Sejarah,2486,4.9,8.5,9800
+166,Destinasi Wisata 66,Jawa Timur,Kuliner,14322,4.5,8.7,9100
+167,Destinasi Wisata 67,DKI Jakarta,Kuliner,8838,4.4,8.5,9800
+168,Destinasi Wisata 68,Jawa Barat,Religi,11911,3.6,8.1,8500
+169,Destinasi Wisata 69,Jawa Barat,Budaya,3411,4.4,8.1,8500
+171,Destinasi Wisata 71,Jawa Barat,Sejarah,2343,3.7,8.1,8500
+173,Destinasi Wisata 73,Jawa Barat,Sejarah,3476,4.8,8.1,8500
+174,Destinasi Wisata 74,Jawa Timur,Religi,2459,4.6,8.7,9100
+176,Destinasi Wisata 76,DI Yogyakarta,Religi,7194,4.6,9.0,11200
+178,Destinasi Wisata 78,Bali,Religi,11611,3.9,9.2,12500
+179,Destinasi Wisata 79,Jawa Barat,Kuliner,5236,4.7,8.1,8500
+180,Destinasi Wisata 80,DKI Jakarta,Budaya,2302,4.7,8.5,9800
+181,Destinasi Wisata 81,Jawa Barat,Religi,8655,4.8,8.1,8500
+182,Destinasi Wisata 82,DKI Jakarta,Alam,8620,4.9,8.5,9800
+186,Destinasi Wisata 86,DKI Jakarta,Kuliner,6034,4.5,8.5,9800
+187,Destinasi Wisata 87,Jawa Barat,Alam,4561,4.6,8.1,8500
+189,Destinasi Wisata 89,Jawa Timur,Sejarah,14422,4.8,8.7,9100
+191,Destinasi Wisata 91,DKI Jakarta,Kuliner,14575,4.1,8.5,9800
+192,Destinasi Wisata 92,DKI Jakarta,Kuliner,6787,3.6,8.5,9800
+193,Destinasi Wisata 93,Jawa Barat,Alam,9315,4.4,8.1,8500
+194,Destinasi Wisata 94,DKI Jakarta,Sejarah,9708,3.6,8.5,9800
+195,Destinasi Wisata 95,DKI Jakarta,Alam,12335,4.2,8.5,9800
+197,Destinasi Wisata 97,Jawa Barat,Budaya,2549,3.9,8.1,8500
